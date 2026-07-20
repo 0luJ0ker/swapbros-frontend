@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { PixelSprite, DISC, CONTROLLER_A, CONTROLLER_B } from "./PixelSprite";
+import Logo from "./Logo";
 
 export default function AuthLayout({
   eyebrow,
@@ -42,8 +43,9 @@ export default function AuthLayout({
           style={{ animation: "drift 7s ease-in-out infinite reverse" }}
         />
 
-        <Link to="/" className="relative z-10 font-podium text-white uppercase text-3xl tracking-wider w-fit">
-          SwapBros
+        <Link to="/" className="relative z-10 flex items-center gap-2 w-fit">
+          <Logo size={26} />
+          <span className="font-podium text-white uppercase text-3xl tracking-wider">SwapBros</span>
         </Link>
 
         <div className="relative z-10 max-w-sm">
@@ -77,8 +79,9 @@ export default function AuthLayout({
       {/* ---------- FORM PANEL ---------- */}
       <div className="flex items-center justify-center px-6 py-14 sm:py-20">
         <div className="w-full max-w-sm">
-          <Link to="/" className="font-podium text-white uppercase text-2xl tracking-wider md:hidden mb-10 block w-fit">
-            SwapBros
+          <Link to="/" className="flex items-center gap-2 md:hidden mb-10 w-fit">
+            <Logo size={22} />
+            <span className="font-podium text-white uppercase text-2xl tracking-wider">SwapBros</span>
           </Link>
 
           <span className="text-amber text-xs tracking-[0.24em] uppercase font-inter">{eyebrow}</span>
