@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowUpRight, X, MessageCircle } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { useUnreadCount } from "../lib/useUnreadCount";
-import Logo from "./Logo";
+import Wordmark from "./Wordmark";
 
 const NAV_LINKS: { label: string; to: string }[] = [
   { label: "Browse", to: "/browse" },
@@ -21,11 +21,8 @@ export default function Navbar() {
     <>
       {/* ---------- NAVBAR ---------- */}
       <header className="sticky top-0 z-30 bg-ink/90 backdrop-blur-md border-b border-white/10 flex items-center justify-between px-6 sm:px-10 lg:px-16 py-4 lg:py-5">
-        <Link to="/" className="flex items-center gap-2.5">
-          <Logo size={30} />
-          <span className="font-podium text-white font-bold uppercase text-3xl sm:text-4xl tracking-wider">
-            SwapBros
-          </span>
+        <Link to="/">
+          <Wordmark />
         </Link>
 
         <nav className="hidden md:flex items-center gap-10 font-inter text-sm text-white/80 tracking-widest uppercase">
@@ -98,12 +95,7 @@ export default function Navbar() {
         }`}
       >
         <div className="shrink-0 flex items-center justify-between px-6 sm:px-10 py-5">
-          <span className="flex items-center gap-2.5">
-            <Logo size={26} />
-            <span className="font-podium text-white font-bold uppercase text-3xl tracking-wider">
-              SwapBros
-            </span>
-          </span>
+          <Wordmark className="text-3xl" />
           <button aria-label="Close menu" onClick={() => setMenuOpen(false)}>
             <X className="w-7 h-7 text-white" />
           </button>
